@@ -1,0 +1,8 @@
+stage,oof_auc,note
+LogisticRegression,0.74545,zoo baseline (impute -> scale -> LR)
+HistGradientBoosting,0.75685,"sklearn GBM, 5-fold"
+LightGBM,0.75791,"5-fold, lr 0.03 defaults"
+XGBoost,0.75907,"5-fold, lossguide/hist"
+CatBoost,0.75925,"best single, native categoricals"
+rank-avg HGB+LGB+XGB+CAT+LR,0.76126,best of 26 rank-average combos
+LR-stacker on ranked OOF,0.76156,CHOSEN final submission

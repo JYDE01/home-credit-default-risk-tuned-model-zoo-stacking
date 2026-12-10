@@ -1,0 +1,11 @@
+{
+  "stacker": "LogisticRegression on rank-normalised OOF preds",
+  "oof_auc": 0.76156,
+  "weights": {
+    "HGB": 0.52,
+    "LGB": 0.47,
+    "XGB": 0.82,
+    "CAT": 1.41,
+    "LR": 0.64
+  }
+}
